@@ -250,19 +250,19 @@ def test_once(X_train, X_test, y_train, y_test, features):
     return fitted_models
 
 
-def save_importance(model, X_test, y_test):
-    """Calculate permutation importance for the all-feature model."""
+def save_importance(model, X_train, y_train):
+    """Calculate permutation importance using training data."""
     result = permutation_importance(
         model,
-        X_test,
-        y_test,
+        X_train,
+        y_train,
         scoring="roc_auc",
         n_repeats=20,
         random_state=SEED,
     )
 
     importance_df = pd.DataFrame({
-        "feature": X_test.columns,
+        "feature": X_train.columns,
         "importance_mean": result.importances_mean,
         "importance_std": result.importances_std,
     }).sort_values("importance_mean", ascending=False)
@@ -309,10 +309,10 @@ def main():
     )
 
     save_importance(
-        fitted_models["All features"],
-        X_test,
-        y_test,
-    )
+    fitted_models["All features"],
+    X_train,
+    y_train,
+)
 
     print("\nAnalysis completed.")
     print("Figures saved in:", FIGURES)
