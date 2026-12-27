@@ -83,6 +83,18 @@ The ROC curves provide a visual comparison of the models across classification t
 
 The generated figures and numerical results are saved in the `figures/` and `results/` directories.
 
+## Figures
+
+![Distribution of tumour classes](figures/class_distribution.png)
+
+![Mean radius by tumour class](figures/mean_radius_boxplot.png)
+
+![ROC curves](figures/roc_curves.png)
+
+![Confusion matrix](figures/confusion_matrix.png)
+
+![Top 10 permutation importances](figures/feature_importance.png)
+
 ## Discussion and limitations
 
 The results show that logistic regression can achieve high classification performance on the Breast Cancer Wisconsin Diagnostic dataset. The model using all 30 features achieved a test ROC-AUC close to 1.0 and an accuracy of 96.5%. This was considerably better than the majority-class baseline.
