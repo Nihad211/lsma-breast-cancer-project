@@ -4,10 +4,10 @@ Tick each box (change `[ ]` to `[x]`) only when it is true. The last box comes l
 
 ## Plan and data
 
-- [ ] `plan.md` was filled in before the analysis started.
-- [ ] Every data source is recorded in `data/README.md` with its link, licence and date accessed.
-- [ ] No file over 50 MB is committed; large data are fetched by `scripts/get_data.py`.
-- [ ] The project holds no personal data and no passwords, API keys or tokens.
+- [x] `plan.md` was filled in before the analysis started.
+- [x] Every data source is recorded in `data/README.md` with its link, licence and date accessed.
+- [x] No file over 50 MB is committed; large data are fetched by `scripts/get_data.py`.
+- [x] The project holds no personal data and no passwords, API keys or tokens.
 
 ## Code
 
