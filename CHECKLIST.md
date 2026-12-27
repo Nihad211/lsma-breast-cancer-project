@@ -17,11 +17,11 @@ Tick each box (change `[ ]` to `[x]`) only when it is true. The last box comes l
 
 ## Figures and report
 
-- [ ] At least three figures, each with labelled axes, units and readable text, saved in `figures/`.
+- [x]At least three figures, each with labelled axes, units and readable text, saved in `figures/`.
 - [ ] Every figure in `figures/` is shown and discussed in `report.md`.
-- [ ] Every number in the report comes from code I ran, and sits next to a baseline.
-- [ ] The report states its limitations and does not read correlation as cause.
-- [ ] The AI use section says which tools I used, what for and how I checked the output (or that I used none).
+- [x] Every number in the report comes from code I ran, and sits next to a baseline.
+- [x] The report states its limitations and does not read correlation as cause.
+- [x] The AI use section says which tools I used, what for and how I checked the output (or that I used none).
 - [ ] I reviewed my work against `RUBRIC.md` and improved the weakest area.
 - [ ] `python tests/check_results.py` passes on my computer.
 
