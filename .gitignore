@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Editors and systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets: never commit these
+.env
+*.key
+*.token
+
+# Large downloaded data: keep it out of the repository and fetch it with a script
+data/raw/
