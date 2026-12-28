@@ -87,13 +87,23 @@ The generated figures and numerical results are saved in the `figures/` and `res
 
 ![Distribution of tumour classes](figures/class_distribution.png)
 
+*Figure 1: Distribution of tumour classes.* The dataset contains 357 benign (62.7%) and 212 malignant (37.3%) cases. The classes are moderately imbalanced, which is why a stratified split was used.
+
 ![Mean radius by tumour class](figures/mean_radius_boxplot.png)
+
+*Figure 2: Mean radius by tumour class.* Malignant tumours tend to have a larger mean radius (median about 17.3 compared with 12.2). The boxes do not overlap, but the full ranges do, so mean radius alone cannot separate all cases.
 
 ![ROC curves](figures/roc_curves.png)
 
+*Figure 3: ROC curves on the test set.* The curves show the true positive rate against the false positive rate across all thresholds. Both models perform far better than random guessing. The all-feature model (AUC = 0.996) performs slightly better than the three-feature model (AUC = 0.984).
+
 ![Confusion matrix](figures/confusion_matrix.png)
 
+*Figure 4: Confusion matrix for the all-feature model.* The model misclassified 4 of 114 test cases: one benign tumour and three malignant tumours.
+
 ![Top 10 permutation importances](figures/feature_importance.png)
+
+*Figure 5: Top 10 permutation importances for the all-feature model.* Worst texture had the largest effect, followed by radius error and worst symmetry. All decreases in ROC-AUC were small (below 0.007), possibly because correlated features share information. The three selected features are not among the top 10, but this does not mean that they are uninformative. Permutation importance indicates predictive usefulness, not causation.
 
 ## Discussion and limitations
 
