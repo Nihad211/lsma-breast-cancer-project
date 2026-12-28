@@ -11,19 +11,19 @@ Tick each box (change `[ ]` to `[x]`) only when it is true. The last box comes l
 
 ## Code
 
-- [ ] A fresh copy reruns the whole analysis with the one command in the report.
-- [ ] Every random seed is fixed, and the test set (if any) was used once, at the end.
-- [ ] Any function I wrote for reuse has at least one test with an answer I worked out myself.
+- [x] A fresh copy reruns the whole analysis with the one command in the report.
+- [x] Every random seed is fixed, and the test set (if any) was used once, at the end.
+- [x] Any function I wrote for reuse has at least one test with an answer I worked out myself.
 
 ## Figures and report
 
-- [x]At least three figures, each with labelled axes, units and readable text, saved in `figures/`.
-- [ ] Every figure in `figures/` is shown and discussed in `report.md`.
+- [x] At least three figures, each with labelled axes, units and readable text, saved in `figures/`.
+- [x] Every figure in `figures/` is shown and discussed in `report.md`.
 - [x] Every number in the report comes from code I ran, and sits next to a baseline.
 - [x] The report states its limitations and does not read correlation as cause.
 - [x] The AI use section says which tools I used, what for and how I checked the output (or that I used none).
-- [ ] I reviewed my work against `RUBRIC.md` and improved the weakest area.
-- [ ] `python tests/check_results.py` passes on my computer.
+- [x] I reviewed my work against `RUBRIC.md` and improved the weakest area.
+- [x] `python tests/check_results.py` passes on my computer.
 
 ## Share
 
