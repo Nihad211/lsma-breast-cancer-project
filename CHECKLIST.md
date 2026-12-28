@@ -27,4 +27,4 @@ Tick each box (change `[ ]` to `[x]`) only when it is true. The last box comes l
 
 ## Share
 
-- [ ] Ready to share
+- [x] Ready to share
